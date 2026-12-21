@@ -9,7 +9,7 @@ package:
 
 tasks:
   - key: code
-    call: git/clone 2.4.1
+    call: git/clone 2.5.0
     with:
       repository: https://github.com/rwx-cloud/terraform-provider-rwx.git
       ref: ${{ params.commit-sha }}
